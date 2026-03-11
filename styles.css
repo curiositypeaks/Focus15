@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Wittgenstein:wght@400;36&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Micro 5:wght@400;16&display=swap');
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+
+  background: white;
+  user-select: none;
+  -webkit-app-region: drag;
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    width: 320px;
+    height: 320px;
+    padding: 1rem 1.0625rem;
+
+
+    background-image: url("assets/image.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.Timer-bg { 
+  display: flex;
+  position: absolute;
+  width: 220px;
+  height: 70px;
+  left: 45px;
+  top: 160px;
+
+  background-image: url("assets/image2.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+#Timer {
+  display: flex;
+  position: absolute;
+  width: 117px;
+  height: 35px;
+  left: 65px;
+  top: 10px;
+
+
+
+  font-family: 'Wittgenstein';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 54px;
+
+
+  color: #FFFFFF;
+}
+
+#startStopBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  width: 67px;
+  height: 24px;
+  left: 68px;
+  top: 238px;
+
+  font-family: 'Micro 5';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 20px;
+
+  color: #000000;
+  
+  background-color: #D6B76F;
+  background-image: url("assets/image3.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 10px 15px;
+  border: none;
+
+}
+
+#resetBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  width: 67px;
+  height: 24px;
+  left: 176px;
+  top: 238px;
+
+  font-family: 'Micro 5';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 20px;
+
+  color: #000000;
+
+  background-color: #D6B76F;
+  background-image: url("assets/image3.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 10px 15px;
+  border: none;
+  box-sizing: border-box;
+
+}
+button,
+input,
+textarea,
+select {
+  -webkit-app-region: no-drag;
+  cursor: pointer;
+}
